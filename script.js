@@ -27,7 +27,7 @@
     "Oops! Qaçdı 😜",
     "Kediciklər gözləyir, Yox demək olmaz 🐱🐾",
     "Yaxşı cəhd idi, amma tuta bilməzsən 🙈",
-    "Bəyaz atlı prensin qatarı artıq yoldadır 🚂💨",
+    "Sumqayıt-Zabrat-Bakı qatarı artıq yoldadır 🚂💨",
     'Təslim ol və "Əlbəttə çıxaram"a bas 🥰',
   ];
 
@@ -375,7 +375,7 @@
   function handleYesClick(choice) {
     selectedChoice = choice;
     hideNoButton();
-    reactionText.textContent = "Bunu bilirdim! Dünyanın ən xoşbəxt insanıyam 🥰";
+    reactionText.textContent = "Kediciklər artıq şad xəbəri eşitdi! 🐱🐾";
     launchConfetti(48);
     showStep(step2);
   }
@@ -407,7 +407,7 @@
   btnCopyReply.addEventListener("click", async () => {
     const answerPrefix =
       selectedChoice === "elbette" ? "Əlbəttə çıxaram! 🥰" : "Hə! 💖";
-    const message = `${answerPrefix} ${selectedDate} tarixini seçdim! Bəyaz atlı prensimi Qatar ilə gözləyirəm 🚂🤍✨`;
+    const message = `${answerPrefix} ${selectedDate} tarixini seçdim! Kediciklər və Sumqayıt-Zabrat-Bakı qatarı gözləsin 🐱🚂🤍✨`;
 
     try {
       await navigator.clipboard.writeText(message);

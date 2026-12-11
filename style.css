@@ -699,8 +699,8 @@ body {
 
 .ticket-body {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  grid-template-columns: auto 1fr;
+  gap: 12px 24px;
 }
 
 .ticket-field {
@@ -920,6 +920,11 @@ body {
   .ticket-status {
     font-size: 0.7rem;
     padding: 3px 8px;
+  }
+
+  .ticket-body {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
 
   .ticket-value {
